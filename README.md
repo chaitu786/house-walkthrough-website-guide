@@ -2,6 +2,8 @@
 
 By [ARQIVANTA](https://www.instagram.com/arqivanta/). This is how we made "This house is a website". You open it in a browser, slide from day to night, lift the roof off, and walk into any room.
 
+**[Download this guide as a PDF](https://drive.google.com/file/d/1jlDIT55vUfQ0xw6aEmyrUrni8-fa9c4a/view)** (6 pages, with pictures)
+
 You get every step in order, a prompt to copy for each one, and a check to pass before you move on. No source code is included.
 
 > This is a design view, not a construction drawing. A qualified engineer or architect must check anything that will be built.
@@ -184,4 +186,4 @@ Do not publish until I say yes.
 
 Furniture and surfaces: [Poly Haven](https://polyhaven.com) (CC0). Trees and plants: [EZ-Tree](https://github.com/dgreenheck/ez-tree) by Daniel Greenheck (MIT).
 
-Made with AI. Follow [@arqivanta](https://www.instagram.com/arqivanta/) for the next build.
+Made with AI. Follow [@arqivanta](https://www.instagram.com/arqivanta/) for more.
